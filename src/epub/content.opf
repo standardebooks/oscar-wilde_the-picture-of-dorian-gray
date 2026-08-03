@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<package xmlns="http://www.idpf.org/2007/opf" dir="ltr" prefix="se: https://standardebooks.org/vocab/1.0 rdf: http://www.w3.org/1999/02/22-rdf-syntax-ns#" unique-identifier="uid" version="3.0" xml:lang="en-US">
+<package xmlns="http://www.idpf.org/2007/opf" dir="ltr" prefix="rdf: http://www.w3.org/1999/02/22-rdf-syntax-ns#" unique-identifier="uid" version="3.0" xml:lang="en-US">
 	<metadata xmlns:dc="http://purl.org/dc/elements/1.1/">
 		<dc:identifier id="uid">https://standardebooks.org/ebooks/oscar-wilde/the-picture-of-dorian-gray</dc:identifier>
 		<dc:date>2014-05-25T00:00:00Z</dc:date>
@@ -46,10 +46,10 @@
 		<meta id="collection-2" property="belongs-to-collection">The Guardian’s 100 Greatest Novels of All Time (2003)</meta>
 		<meta property="collection-type" refines="#collection-2">set</meta>
 		<meta property="group-position" refines="#collection-2">34</meta>
-		<dc:description id="description">A Victorian dandy turns to a life of debauchery after a magical portrait stops him from aging.</dc:description>
-		<meta id="long-description" property="se:long-description" refines="#description">
+		<dc:abstract>A Victorian dandy turns to a life of debauchery after a magical portrait stops him from aging.</dc:abstract>
+		<dc:description>
 			&lt;p&gt;&lt;i&gt;The Picture of Dorian Gray&lt;/i&gt; was first published as a serial in &lt;i&gt;Lippencott’s Monthly Magazine&lt;/i&gt;, and the publishers thought it would so offend readers that they removed nearly 500 words without &lt;a href="https://standardebooks.org/ebooks/oscar-wilde"&gt;Wilde’s&lt;/a&gt; approval. Wilde soon expanded it and republished it as a novel, including a short preface justifying his art. Even though his contemporaries considered it so offensive that some argued for his prosecution, &lt;i&gt;Dorian Gray&lt;/i&gt; today survives as a classic philosophical novel that explores themes of aestheticism and double lives. Couched in Wilde’s trademark cutting wit, &lt;i&gt;Dorian Gray&lt;/i&gt; is still being adapted today, with Dorian and his moldering portrait remaining cultural touchstones.&lt;/p&gt;
-		</meta>
+		</dc:description>
 		<dc:language>en-GB</dc:language>
 		<dc:source>https://www.gutenberg.org/ebooks/174</dc:source>
 		<dc:source>https://archive.org/details/pictureofdoriang00wildiala</dc:source>
